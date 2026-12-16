@@ -8,4 +8,4 @@ ticker = st.sidebar.text_input(
 st.title(f'Stock price from {ticker}')
 
 fig = plot_history(ticker)
-st.plotly_chart(figure)
+st.plotly_chart(fig)
